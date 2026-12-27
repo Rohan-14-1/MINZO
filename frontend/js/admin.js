@@ -769,7 +769,7 @@ function renderAdminLogin() {
         <form id="admin-login-form" style="display:flex;flex-direction:column;gap:12px;">
           <div>
             <label class="text-xs font-bold" style="display:block;margin-bottom:4px;">Admin Email</label>
-            <input type="email" id="admin-email" class="input" required placeholder="admin@minzo.store" />
+            <input type="email" id="admin-email" class="input" required placeholder="Enter admin email" />
           </div>
           <div>
             <label class="text-xs font-bold" style="display:block;margin-bottom:4px;">Password</label>
