@@ -22,7 +22,9 @@ const __dirname = path.dirname(__filename);
 const app = express();
 app.set('trust proxy', 1);
 
-const uploadsDir = path.resolve(__dirname, '../../uploads');
+const uploadsDir = process.env.VERCEL
+  ? '/tmp/uploads'
+  : path.resolve(__dirname, '../../uploads');
 fs.mkdirSync(uploadsDir, { recursive: true });
 
 app.use(
@@ -105,21 +107,25 @@ app.use(errorHandler);
 
 const PORT = process.env.PORT || 5001;
 
-connectDB()
-  .then(() => {
-    const server = app.listen(PORT, () => {
-      console.log(`MINZO API server running on http://localhost:${PORT}`);
-    });
-    const shutdown = async () => {
-      server.close(async () => {
-        await pool.end().catch(() => {});
-        process.exit(0);
+if (!process.env.VERCEL) {
+  connectDB()
+    .then(() => {
+      const server = app.listen(PORT, () => {
+        console.log(`MINZO API server running on http://localhost:${PORT}`);
       });
-    };
-    process.on('SIGTERM', shutdown);
-    process.on('SIGINT', shutdown);
-  })
-  .catch((err) => {
-    console.error('Failed to start server:', err);
-    process.exit(1);
-  });
+      const shutdown = async () => {
+        server.close(async () => {
+          await pool.end().catch(() => {});
+          process.exit(0);
+        });
+      };
+      process.on('SIGTERM', shutdown);
+      process.on('SIGINT', shutdown);
+    })
+    .catch((err) => {
+      console.error('Failed to start server:', err);
+      process.exit(1);
+    });
+}
+
+export default app;

@@ -5,7 +5,9 @@ import { isCloudinaryConfigured } from './cloudinary.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
-const uploadsDir = path.resolve(__dirname, '../../uploads');
+const uploadsDir = process.env.VERCEL
+  ? '/tmp/uploads'
+  : path.resolve(__dirname, '../../uploads');
 
 const storage = isCloudinaryConfigured
   ? multer.memoryStorage()
