@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="minzo-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF6B5A" />
+      <stop offset="100%" stop-color="#F25A48" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#minzo-grad)" />
+  <path
+    d="M16 46V18h7.2l8.8 14.4L40.8 18H48v28h-6.8V29.6l-7.5 11.8h-3.4l-7.5-11.8V46H16z"
+    fill="#FFFFFF"
+  />
+  <circle cx="51" cy="13" r="3" fill="#FFF9F3" opacity="0.9" />
+</svg>
