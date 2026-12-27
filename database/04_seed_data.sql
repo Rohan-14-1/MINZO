@@ -22,6 +22,5 @@ ON CONFLICT (code) DO NOTHING;
 
 INSERT INTO users (name, email, phone, password_hash, role)
 VALUES
-  ('MINZO Admin', 'admin@minzo.store', '9999999999', crypt('MinzoAdmin@2026', gen_salt('bf', 12)), 'admin'),
-  ('Aarav Sharma', 'customer@minzo.store', '9876543210', crypt('Customer@123', gen_salt('bf', 12)), 'customer')
+  ('MINZO Admin', 'admin@minzo.store', '9999999999', crypt('MinzoAdmin@2026', gen_salt('bf', 12)), 'admin')
 ON CONFLICT (email) DO NOTHING;
