@@ -3,8 +3,8 @@ export const BACKEND_ORIGIN = ['5173', '5500', '3000'].includes(window.location.
   : '';
 export const API_URL = `${BACKEND_ORIGIN}/api`;
 
-export const FREE_SHIPPING_THRESHOLD = 499;
-export const STANDARD_SHIPPING_CHARGE = 49;
+export const FREE_SHIPPING_THRESHOLD = 0;
+export const STANDARD_SHIPPING_CHARGE = 0;
 
 export const FALLBACK_IMAGE =
   "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400' viewBox='0 0 400 400'%3E%3Crect width='400' height='400' fill='%23FFF9F3'/%3E%3Ccircle cx='200' cy='180' r='56' fill='%23FFE5D9'/%3E%3Ctext x='200' y='275' text-anchor='middle' font-family='Poppins,sans-serif' font-size='22' font-weight='600' fill='%23FF6B5A'%3EMINZO%3C/text%3E%3C/svg%3E";

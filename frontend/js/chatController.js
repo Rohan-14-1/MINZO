@@ -44,7 +44,7 @@ export const handleSupportChat = async (req, res, next) => {
     if (lower.includes('shipping') || lower.includes('delivery') || lower.includes('pincode')) {
       return res.json({
         reply:
-          'We offer FREE shipping on all orders ₹499 and above (₹49 flat fee below ₹499). Standard delivery across India takes 3–7 business days depending on your PIN code. You can check exact delivery estimates on any product page!',
+          'We offer FREE shipping on all orders across India with no minimum order value! Standard delivery takes 3–7 business days depending on your PIN code. You can check exact delivery estimates on any product page!',
         suggestions: ['Return Policy', 'Payment Options', 'Show Trending Products'],
       });
     }

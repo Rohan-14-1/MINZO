@@ -4,7 +4,7 @@ import { addRecentSearch, getCurrentUser, getRecentSearches, updateHeaderBadges 
 const ANNOUNCEMENTS = [
   'Discover Trending Products at Amazing Prices!',
   'Special Deals on Your Favourite Finds.',
-  'Shop More, Save More! Free Shipping on Orders ₹499+',
+  'Shop More, Save More! Free Shipping on All Orders',
 ];
 
 const NAV_CATEGORIES = [

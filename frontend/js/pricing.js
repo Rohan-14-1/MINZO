@@ -1,12 +1,9 @@
 import { query } from './db.js';
 
-export const FREE_SHIPPING_THRESHOLD = 499;
-export const STANDARD_SHIPPING_CHARGE = 49;
+export const FREE_SHIPPING_THRESHOLD = 0;
+export const STANDARD_SHIPPING_CHARGE = 0;
 
-export const calculateShipping = (subtotal) => {
-  if (subtotal <= 0) return 0;
-  return subtotal >= FREE_SHIPPING_THRESHOLD ? 0 : STANDARD_SHIPPING_CHARGE;
-};
+export const calculateShipping = () => 0;
 
 export const validateAndComputeCoupon = async (code, subtotal) => {
   if (!code) return { discountAmount: 0, coupon: null, error: null };

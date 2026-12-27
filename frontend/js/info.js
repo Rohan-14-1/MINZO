@@ -22,7 +22,7 @@ const INFO_CONTENT = {
     body: [
       'How do I place an order? Click Buy Now or Add to Cart on any product, enter your delivery address, and confirm your Cash on Delivery (COD) order—no account or login is required.',
       'How do I track my order? Open the Track Order page and enter either your Email ID or 10-digit Contact Number used during checkout.',
-      'What are the shipping charges? Orders ₹499 and above qualify for FREE shipping. Orders below ₹499 have a flat ₹49 shipping fee.',
+      'What are the shipping charges? We offer FREE shipping on all orders across India with no minimum order value.',
       'What payment method do you accept? We currently accept Cash on Delivery (COD) so you can pay when your order arrives at your doorstep.',
       'How long does delivery take? Standard shipping across India takes 3–7 business days depending on your PIN code.',
     ],
@@ -31,7 +31,7 @@ const INFO_CONTENT = {
     title: 'Shipping Policy',
     body: [
       'Orders are processed and dispatched within 24–48 business hours after confirmation.',
-      'Free shipping applies automatically on order subtotals of ₹499 or more. A flat ₹49 shipping charge applies on orders below ₹499.',
+      'Free shipping applies automatically on all orders with no minimum order value.',
       'Delivery timelines range between 3–7 business days across serviceable Indian PIN codes.',
       'You can check live delivery updates anytime on the Track Order page using your Email ID or Contact Number.',
     ],
