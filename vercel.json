@@ -1,14 +1,26 @@
 {
   "version": 2,
-  "functions": {
-    "api/index.js": {
-      "includeFiles": "frontend/**"
-    }
-  },
+  "regions": ["sin1"],
   "rewrites": [
     {
-      "source": "/(.*)",
+      "source": "/api/(.*)",
       "destination": "/api/index.js"
+    },
+    {
+      "source": "/uploads/(.*)",
+      "destination": "/api/index.js"
+    },
+    {
+      "source": "/js/(server|db|cloudinary|seedData|authMiddleware|errorHandler|upload|slugify|mappers|pricing|adminController|authController|chatController|orderController|productController|adminRoutes|authRoutes|orderRoutes|productRoutes|supportRoutes).js",
+      "destination": "/api/index.js"
+    },
+    {
+      "source": "/",
+      "destination": "/frontend/index.html"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/frontend/$1"
     }
   ]
 }
